@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">TV Touch Receiver</string>
+    <string name="service_description">Simulates touch gestures on Android TV from mobile controller.</string>
+</resources>
